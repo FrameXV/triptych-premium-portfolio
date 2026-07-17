@@ -28,7 +28,7 @@ test("server-renders the portfolio collection", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>Triptych \/ Three Premium Digital Worlds<\/title>/i);
+  assert.match(html, /<title>Portfolio \/ Three Premium Digital Worlds<\/title>/i);
   assert.match(html, /href="\/aurelis"/);
   assert.match(html, /href="\/kinetic"/);
   assert.match(html, /href="\/atelier"/);

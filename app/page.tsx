@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <main className="collection">
       <header className="collection-nav">
-        <Link href="/" className="wordmark">TRIPTYCH<span>/26</span></Link>
+        <Link href="/" className="wordmark">PORTFOLIO</Link>
         <p>Three premium digital worlds</p>
         <a href="#collection" className="round-link" aria-label="View collection">↓</a>
       </header>

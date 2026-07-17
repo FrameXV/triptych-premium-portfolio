@@ -31,7 +31,7 @@ jobs:
         run: npm run build:pages
         env:
           GITHUB_PAGES: "true"
-          NEXT_PUBLIC_BASE_PATH: /triptych-premium-portfolio
+          NEXT_PUBLIC_BASE_PATH: /portfolio
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
