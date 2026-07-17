@@ -38,9 +38,9 @@ test("server-renders the portfolio collection", async () => {
 
 test("server-renders all three premium worlds", async () => {
   const worlds = [
-    ["/aurelis", /Aurelis retreat set into the snow-covered Dolomites/],
-    ["/kinetic", /Kinetic® Motion OS/],
-    ["/atelier", /Digital exhibition · 01—04/],
+    ["/aurelis/", /Aurelis retreat set into the snow-covered Dolomites/],
+    ["/kinetic/", /Kinetic® Motion OS/],
+    ["/atelier/", /Digital exhibition · 01—04/],
   ];
 
   for (const [pathname, signature] of worlds) {

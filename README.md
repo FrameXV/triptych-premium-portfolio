@@ -1,53 +1,65 @@
-# Triptych / Three Premium Digital Worlds
+<div align="center">
 
-A portfolio collection of three independent premium web experiences inspired by cinematic motion, editorial hospitality and digital sculpture.
+<a href="https://framexv.github.io/triptych-premium-portfolio/">
+  <img src="public/og.png" alt="Triptych — three premium digital worlds" width="100%" />
+</a>
 
-**[View the live collection →](https://triptych-premium-worlds-26.bauds-mallow-0r5bx7o.chatgpt.site)**
+# TRIPTYCH
 
-![Triptych social preview](public/og.png)
+### Three ideas. Three atmospheres. One evolving portfolio.
 
-## The three worlds
+[![Live Portfolio](https://img.shields.io/badge/OPEN_LIVE_PORTFOLIO-111111?style=for-the-badge&logo=github)](https://framexv.github.io/triptych-premium-portfolio/)
+[![GitHub Pages](https://img.shields.io/github/actions/workflow/status/FrameXV/triptych-premium-portfolio/pages.yml?style=for-the-badge&label=GITHUB%20PAGES)](https://github.com/FrameXV/triptych-premium-portfolio/actions/workflows/pages.yml)
 
-### 01 — Aurelis
+An evolving collection of premium websites, interactive concepts and future client cases by **FrameXV**.
 
-**Private alpine retreat** — an immersive hospitality story built around large-scale architectural photography, editorial typography and a calm, tactile visual system.
+</div>
 
-[Open Aurelis](https://triptych-premium-worlds-26.bauds-mallow-0r5bx7o.chatgpt.site/aurelis)
+---
 
-![Aurelis retreat in the Dolomites](public/images/aurelis-hero.webp)
+## Selected worlds
 
-### 02 — Kinetic
+| 01 — Aurelis | 02 — Kinetic | 03 — Atelier NØ3 |
+|:--|:--|:--|
+| Private alpine retreat | Motion intelligence platform | Digital sculpture exhibition |
+| Editorial hospitality, cinematic photography and quiet luxury. | Interactive modes, animated systems and product storytelling. | Museum-scale composition, original artwork and sculptural depth. |
+| [View case →](https://framexv.github.io/triptych-premium-portfolio/aurelis/) | [View case →](https://framexv.github.io/triptych-premium-portfolio/kinetic/) | [View case →](https://framexv.github.io/triptych-premium-portfolio/atelier/) |
 
-**Motion intelligence platform** — a dark cinematic product experience with interactive motion modes, generative orbits, animated timelines and live visual metrics.
+<br />
 
-[Open Kinetic](https://triptych-premium-worlds-26.bauds-mallow-0r5bx7o.chatgpt.site/kinetic)
+<table>
+  <tr>
+    <td width="50%"><img src="public/images/aurelis-hero.webp" alt="Aurelis alpine retreat" /></td>
+    <td width="50%"><img src="public/images/atelier-bronze.webp" alt="Atelier NØ3 bronze sculpture" /></td>
+  </tr>
+</table>
 
-### 03 — Atelier NØ3
+## What this portfolio demonstrates
 
-**Digital sculpture exhibition** — a long-form museum experience with featured works, four curatorial rooms, an exhibition index and original bronze / glass artworks.
+- Art direction translated into production-ready responsive interfaces
+- Distinct visual systems instead of repeated landing-page templates
+- Editorial layouts, cinematic transitions and purposeful interaction
+- Accessible navigation, forms and reduced-motion support
+- Original imagery, social preview assets and polished presentation
 
-[Open Atelier NØ3](https://triptych-premium-worlds-26.bauds-mallow-0r5bx7o.chatgpt.site/atelier)
+## Built with
 
-![Atelier NØ3 featured bronze work](public/images/atelier-bronze.webp)
+`React 19` · `Next.js` · `TypeScript` · `vinext` · `CSS Motion` · `GitHub Actions` · `GitHub Pages`
 
-## Highlights
+## Portfolio roadmap
 
-- Three standalone responsive experiences in one collection
-- Original generated editorial artwork and architectural imagery
-- Interactive motion playground and pointer-reactive visuals
-- Accessible navigation, labeled forms and reduced-motion support
-- Responsive layouts for mobile, tablet and desktop
-- Site-specific metadata and social sharing card
+This repository is designed to grow. New client and concept cases can be added as independent routes while the main collection remains a curated index.
 
-## Stack
+```text
+app/
+  page.tsx              Portfolio index
+  aurelis/              Hospitality case
+  kinetic/              Product case
+  atelier/              Culture / exhibition case
+public/images/          Case imagery and social assets
+```
 
-- React 19
-- Next.js-compatible App Router via vinext
-- TypeScript
-- CSS motion and responsive art direction
-- Cloudflare Workers-compatible output
-
-## Run locally
+## Local development
 
 Requires Node.js 22.13 or newer.
 
@@ -56,23 +68,22 @@ npm install
 npm run dev
 ```
 
-Create a production build:
+Validate the production build and rendered routes:
 
 ```bash
-npm run build
+npm test
 ```
 
-## Structure
+GitHub Pages is deployed automatically from `main`. The source remains here; the live static build is published by the workflow in `.github/workflows/pages.yml`.
 
-```text
-app/
-  page.tsx              Collection index
-  aurelis/              Alpine retreat
-  kinetic/              Motion intelligence platform
-  atelier/              Digital sculpture exhibition
-public/images/          Original project artwork
-```
+## Creative reference
 
-## Credits
+The initial visual research considered selected experiments from [zubropo/portfolio](https://github.com/zubropo/portfolio). All implementation, content and final art direction in this repository are original.
 
-Visual direction was informed by selected experiments from [zubropo/portfolio](https://github.com/zubropo/portfolio): Lumora, Loopstack and Laocoön. This repository contains an original implementation, content and art direction.
+---
+
+<div align="center">
+  <strong>FrameXV · Digital experiences with atmosphere</strong><br />
+  <a href="https://framexv.github.io/triptych-premium-portfolio/">Live portfolio</a> ·
+  <a href="https://github.com/FrameXV">GitHub profile</a>
+</div>
